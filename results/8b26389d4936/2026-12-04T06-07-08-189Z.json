@@ -1,0 +1,254 @@
+{
+  "url": "https://framework-11ty.netlify.app/groups",
+  "name": "11ty – groups",
+  "group": "frameworks",
+  "groupName": "Framework-vergelijking",
+  "timestamp": 1796364428189,
+  "date": "2026-12-04T06:07:08.189Z",
+  "runId": "2026-12-04T06-04-06-489Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 41556,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://framework-11ty.netlify.app/groups",
+    "finalUrl": "https://framework-11ty.netlify.app/groups/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 799,
+      "lcp": 799,
+      "si": 838,
+      "tbt": 0,
+      "tti": 799,
+      "cls": 0.001,
+      "ttfb": 621,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 19,
+      "networkRtt": 0,
+      "networkServerLatency": 21.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 216.1,
+      "elementRenderDelay": 69.2
+    },
+    "weight": {
+      "total": 72966,
+      "requests": 8,
+      "mainDocument": 5931,
+      "byType": {
+        "total": {
+          "bytes": 57774,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 35444,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 12447,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 5931,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 3828,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 124,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 2,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 212.5,
+      "byGroup": {
+        "other": 109.3,
+        "styleLayout": 36.7,
+        "scriptEvaluation": 34.2,
+        "parseHTML": 12.8,
+        "paintCompositeRender": 11.1,
+        "scriptParseCompile": 8.3
+      },
+      "bootupMs": 13.4,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 168,
+      "depth": 9,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 11047.166666666668,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 23,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 7,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 771.1,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 14
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2664,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-04T06:07:23.897Z",
+      "runtimeMs": 6480.7
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1697,
+    "elementRenderDelay": 94.7
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M8ZTMETZM35Y2N878TAW79ZS"
+    },
+    "violations": 0,
+    "passes": 407,
+    "incomplete": 2,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "234e4e06d798",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"760c19484910990b1e495b00285d5ae2-ssl\""
+        }
+      },
+      {
+        "hash": "234e4e06d798",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535992",
+          "etag": "W/\"760c19484910990b1e495b00285d5ae2-ssl\""
+        }
+      },
+      {
+        "hash": "234e4e06d798",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "16",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535985",
+          "etag": "W/\"760c19484910990b1e495b00285d5ae2-ssl\""
+        }
+      },
+      {
+        "hash": "234e4e06d798",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "23",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535978",
+          "etag": "W/\"760c19484910990b1e495b00285d5ae2-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
