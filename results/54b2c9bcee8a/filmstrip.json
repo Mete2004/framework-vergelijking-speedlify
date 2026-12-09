@@ -1,18 +1,18 @@
 {
-  "timestamp": 1796706557950,
+  "timestamp": 1796835548492,
   "height": 498,
   "width": 250,
   "settledAt": 1875,
   "throttlingMethod": "devtools",
   "markers": {
     "ttfb": 1127,
-    "fcp": 1316,
-    "lcp": 1316
+    "fcp": 1351,
+    "lcp": 1351
   },
   "frames": [
     {
       "timing": 375,
-      "file": "f501f4b3744d.jpg"
+      "file": "fe8bd5e25e10.jpg"
     },
     {
       "timing": 750,
