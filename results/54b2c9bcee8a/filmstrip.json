@@ -1,18 +1,18 @@
 {
-  "timestamp": 1797805995302,
+  "timestamp": 1797907475777,
   "height": 500,
   "width": 250,
-  "settledAt": 2250,
+  "settledAt": 1875,
   "throttlingMethod": "devtools",
   "markers": {
     "ttfb": 1127,
-    "fcp": 1470,
-    "lcp": 1470
+    "fcp": 1427,
+    "lcp": 1427
   },
   "frames": [
     {
       "timing": 375,
-      "file": "066060e84af8.jpg"
+      "file": "afe00787bde8.jpg"
     },
     {
       "timing": 750,
@@ -28,7 +28,7 @@
     },
     {
       "timing": 1875,
-      "file": "3e82529b039d.jpg"
+      "file": "8cf5d2337047.jpg"
     },
     {
       "timing": 2250,
